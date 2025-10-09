@@ -13,3 +13,9 @@ Each folder inside `myData/` corresponds to a specific traffic sign type (e.g., 
 - Images are resized and normalized before training.
 - Data is split into training, validation, and test sets.
 - [dataset from kaggle](https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign)
+
+
+
+
+
+shared
